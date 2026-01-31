@@ -1,0 +1,509 @@
+/* Reset e configurações gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Crimson Text', serif;
+    background-color: #f8f5e6;
+    color: #333;
+    line-height: 1.6;
+    overflow-x: hidden;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Container do livro */
+.book-container {
+    position: relative;
+    width: 100%;
+    max-width: 800px;
+    height: 95vh;
+    margin: 0 auto;
+    background-color: #fff;
+    border-radius: 5px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    perspective: 1500px;
+}
+
+/* Páginas */
+.page {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    padding: 20px;
+    display: none;
+    background-color: #fff;
+    transform-origin: left center;
+    transition: transform 0.8s ease;
+    overflow-y: auto;
+}
+
+.page.active {
+    display: block;
+    z-index: 10;
+}
+
+.page-content {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    position: relative;
+}
+
+/* Cabeçalho da página */
+.page-header {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.chapter-caption {
+    font-size: 0.9rem;
+    color: #b8860b;
+    display: flex;
+    align-items: center;
+    font-weight: 600;
+}
+
+.small-cross {
+    font-size: 0.8rem;
+    margin-right: 8px;
+}
+
+/* Corpo da página */
+.page-body {
+    flex: 1;
+    padding: 10px 0;
+}
+
+.page-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    color: #8b4513;
+    margin-bottom: 25px;
+    position: relative;
+    padding-left: 40px;
+}
+
+.page-title:before {
+    content: '✝';
+    position: absolute;
+    left: 0;
+    top: 0;
+    font-size: 1.5rem;
+    color: #b8860b;
+}
+
+/* Rodapé da página */
+.page-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 15px;
+    border-top: 1px solid #f0f0f0;
+    margin-top: 20px;
+}
+
+/* Botões de navegação */
+.prev-btn, .next-btn {
+    background-color: #b8860b;
+    color: white;
+    border: none;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 1.2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+
+.prev-btn:hover, .next-btn:hover {
+    background-color: #a07609;
+    transform: scale(1.05);
+}
+
+.page-indicator {
+    font-size: 0.9rem;
+    color: #666;
+    font-style: italic;
+}
+
+/* Página de capa */
+.cover-page {
+    background: linear-gradient(135deg, #ffd700 0%, #ffd700 50%, #ffffff 50%, #ffffff 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.cover-content {
+    max-width: 80%;
+}
+
+.cover-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    color: #8b4513;
+    margin-bottom: 30px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.cross-icon {
+    font-size: 4rem;
+    color: #8b4513;
+    margin-bottom: 20px;
+    animation: subtlePulse 3s infinite ease-in-out;
+}
+
+.cover-subtitle {
+    font-size: 1.3rem;
+    color: #666;
+    font-style: italic;
+    margin-top: 20px;
+}
+
+.cover-page .next-btn {
+    position: absolute;
+    bottom: 30px;
+    right: 30px;
+}
+
+/* Conteúdo de texto */
+.text-content {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #444;
+}
+
+.text-content p {
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+/* Conteúdo de orações */
+.prayer-content {
+    margin-top: 10px;
+}
+
+.prayer-text {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: #333;
+    margin-bottom: 25px;
+    padding-left: 10px;
+}
+
+.prayer-text p {
+    margin-bottom: 10px;
+}
+
+.prayer-explanation {
+    font-style: italic;
+    color: #666;
+    border-left: 3px solid #b8860b;
+    padding-left: 15px;
+    margin-top: 25px;
+    font-size: 1rem;
+}
+
+/* Lista de mandamentos */
+.commandments-list {
+    margin-top: 20px;
+    padding-left: 20px;
+}
+
+.commandments-list ol {
+    padding-left: 20px;
+}
+
+.commandments-list li {
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #444;
+}
+
+/* Ilustrações */
+.illustration {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.image-container {
+    text-align: center;
+}
+
+.custom-image {
+    max-width: 100%;
+    max-height: 250px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    margin-bottom: 10px;
+    border: 1px solid #f0f0f0;
+}
+
+.illustration-caption {
+    font-style: italic;
+    color: #666;
+    font-size: 0.9rem;
+    margin-top: 5px;
+}
+
+/* Tópicos especiais */
+.special-topic {
+    margin-bottom: 40px;
+}
+
+.special-topic:last-child {
+    margin-bottom: 0;
+}
+
+/* Orações pessoais */
+.personal-prayers {
+    margin-top: 10px;
+}
+
+.prayer-item {
+    margin-bottom: 40px;
+}
+
+.prayer-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    color: #8b4513;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #f0f0f0;
+    padding-bottom: 8px;
+}
+
+.signature {
+    text-align: center;
+    margin-top: 40px;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    color: #8b4513;
+    font-style: italic;
+}
+
+/* Efeito de virada de página */
+.page-turn-effect {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 100;
+    opacity: 0;
+    background: linear-gradient(to right, rgba(0,0,0,0.1) 0%, rgba(0,0,0,0) 100%);
+    transform-origin: left center;
+    transition: transform 0.8s ease, opacity 0.8s ease;
+}
+
+/* Índice de navegação */
+.navigation-index {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    z-index: 50;
+}
+
+.index-toggle {
+    background-color: #b8860b;
+    color: white;
+    border: none;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 1.3rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+
+.index-toggle:hover {
+    background-color: #a07609;
+    transform: scale(1.05);
+}
+
+.index-content {
+    position: absolute;
+    top: 60px;
+    left: 0;
+    width: 250px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+    padding: 20px;
+    display: none;
+    max-height: 70vh;
+    overflow-y: auto;
+}
+
+.index-content h3 {
+    font-family: 'Playfair Display', serif;
+    color: #8b4513;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #f0f0f0;
+    padding-bottom: 10px;
+}
+
+.index-content ul {
+    list-style: none;
+}
+
+.index-content li {
+    margin-bottom: 10px;
+}
+
+.index-content a {
+    text-decoration: none;
+    color: #333;
+    display: block;
+    padding: 8px 10px;
+    border-radius: 5px;
+    transition: all 0.2s ease;
+}
+
+.index-content a:hover {
+    background-color: #fff9e6;
+    color: #b8860b;
+}
+
+/* Animações */
+@keyframes subtlePulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .book-container {
+        height: 100vh;
+        border-radius: 0;
+        box-shadow: none;
+    }
+    
+    .page-content {
+        padding: 15px;
+    }
+    
+    .cover-title {
+        font-size: 2.2rem;
+    }
+    
+    .cross-icon {
+        font-size: 3rem;
+    }
+    
+    .page-title {
+        font-size: 1.5rem;
+    }
+    
+    .prayer-text {
+        font-size: 1.1rem;
+    }
+    
+    .text-content, .commandments-list li {
+        font-size: 1rem;
+    }
+    
+    .prev-btn, .next-btn {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .custom-image {
+        max-height: 200px;
+    }
+    
+    .navigation-index {
+        top: 10px;
+        left: 10px;
+    }
+    
+    .index-toggle {
+        width: 45px;
+        height: 45px;
+        font-size: 1.1rem;
+    }
+    
+    .index-content {
+        width: 220px;
+        max-height: 80vh;
+    }
+}
+
+@media (max-width: 480px) {
+    .cover-title {
+        font-size: 1.8rem;
+    }
+    
+    .cover-subtitle {
+        font-size: 1.1rem;
+    }
+    
+    .page-title {
+        font-size: 1.3rem;
+        padding-left: 30px;
+    }
+    
+    .page-title:before {
+        font-size: 1.2rem;
+    }
+    
+    .prayer-text {
+        font-size: 1rem;
+    }
+    
+    .prev-btn, .next-btn {
+        width: 35px;
+        height: 35px;
+        font-size: 1rem;
+    }
+    
+    .custom-image {
+        max-height: 150px;
+    }
+    
+    .navigation-index {
+        display: none; /* Esconde o índice em telas muito pequenas */
+    }
+}
+
+/* Estado ativo para links do índice */
+.index-content a.active {
+    background-color: #fff9e6;
+    color: #b8860b;
+    font-weight: bold;
+}
+
+/* Animações de transição de página */
+.page-turning {
+    transform: rotateY(-30deg) scale(0.95);
+    opacity: 0.7;
+}

@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>À Procura da Fé - Livro de Aprendizado Cristão</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✝️</text></svg>">
+</head>
+<body>
+    <div class="book-container">
+        <!-- Página 1 - Capa -->
+        <div class="page active" id="page-cover">
+            <div class="page-content cover-page">
+                <div class="cover-content">
+                    <h1 class="cover-title">À procura da fé</h1>
+                    <div class="cross-icon">
+                        <i class="fas fa-cross"></i>
+                    </div>
+                    <p class="cover-subtitle">Livro de aprendizado cristão</p>
+                </div>
+                <button class="next-btn" onclick="nextPage()">
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Página 2 - Introdução -->
+        <div class="page" id="page-intro">
+            <div class="page-content">
+                <div class="page-header">
+                    <div class="chapter-caption">
+                        <i class="fas fa-cross small-cross"></i>
+                        <span>Introdução</span>
+                    </div>
+                </div>
+                <div class="page-body">
+                    <h2 class="page-title">Bem-vindo ao caminho da fé</h2>
+                    <div class="text-content">
+                        <p>Este livro digital foi criado para guiar aqueles que buscam conhecer mais sobre Deus, aprofundar sua fé e aprender os fundamentos do cristianismo.</p>
+                        <p>Aqui você encontrará as principais orações, mandamentos e ensinamentos que formam a base da vida cristã, apresentados de forma simples e acessível para todos.</p>
+                        <p>Que este material seja uma luz em seu caminho espiritual e uma ferramenta para fortalecer sua relação com Deus.</p>
+                        <p>Que o Espírito Santo ilumine seu coração e sua mente durante esta jornada de aprendizado e crescimento na fé.</p>
+                    </div>
+                </div>
+                <div class="page-footer">
+                    <button class="prev-btn" onclick="prevPage()">
+                        <i class="fas fa-arrow-left"></i>
+                    </button>
+                    <button class="next-btn" onclick="nextPage()">
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Página 3 - Pai Nosso -->
+        <div class="page" id="page-1">
+            <div class="page-content">
+                <div class="page-header">
+                    <div class="chapter-caption">
+                        <i class="fas fa-cross small-cross"></i>
+                        <span>Capítulo 1</span>
+                    </div>
+                </div>
+                <div class="page-body">
+                    <h2 class="page-title">Pai Nosso</h2>
+                    <div class="prayer-content">
+                        <div class="prayer-text">
+                            <p>Pai nosso que estás nos céus,</p>
+                            <p>Santificado seja o Vosso nome.</p>
+                            <p>Venha a nós o Vosso Reino,</p>
+                            <p>Seja feita a Vossa vontade,</p>
+                            <p>Assim na terra como no céu.</p>
+                            <p>O pão nosso de cada dia nos dai hoje.</p>
+                            <p>Perdoai as nossas ofensas,</p>
+                            <p>Assim como nós perdoamos a quem nos tem ofendido.</p>
+                            <p>E não nos deixeis cair em tentação,</p>
+                            <p>Mas livrai-nos do mal.</p>
+                            <p>Amém.</p>
+                        </div>
+                        <div class="prayer-explanation">
+                            <p>Esta oração foi ensinada por Jesus Cristo, nosso Salvador, aos seus discípulos, que pediram ao Mestre que os ensinasse a orar.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="page-footer">
+                    <button class="prev-btn" onclick="prevPage()">
+                        <i class="fas fa-arrow-left"></i>
+                    </button>
+                    <button class="next-btn" onclick="nextPage()">
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Página 4 - Ave Maria -->
+        <div class="page" id="page-2">
+            <div class="page-content">
+                <div class="page-header">
+                    <div class="chapter-caption">
+                        <i class="fas fa-cross small-cross"></i>
+                        <span>Capítulo 2</span>
+                    </div>
+                </div>
+                <div class="page-body">
+                    <h2 class="page-title">Ave Maria</h2>
+                    <div class="prayer-content">
+                        <div class="prayer-text">
+                            <p>Ave Maria, cheia de graça,</p>
+                            <p>O Senhor é convosco.</p>
+                            <p>Bendita sois vós entre as mulheres,</p>
+                            <p>E bendito é o fruto do vosso ventre, Jesus.</p>
+                            <p>Santa Maria, Mãe de Deus,</p>
+                            <p>Rogai por nós, pecadores,</p>
+                            <p>Agora e na hora da nossa morte.</p>
+                            <p>Amém.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="page-footer">
+                    <button class="prev-btn" onclick="prevPage()">
+                        <i class="fas fa-arrow-left"></i>
+                    </button>
+                    <button class="next-btn" onclick="nextPage()">
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Página 5 - Santo Anjo -->
+        <div class="page" id="page-3">
+            <div class="page-content">
+                <div class="page-header">
+                    <div class="chapter-caption">
+                        <i class="fas fa-cross small-cross"></i>
+                        <span>Capítulo 3</span>
+                    </div>
+                </div>
+                <div class="page-body">
+                    <h2 class="page-title">Santo Anjo</h2>
+                    <div class="prayer-content">
+                        <div class="prayer-text">
+                            <p>Santo Anjo do Senhor,</p>
+                            <p>Meu zeloso guardador,</p>
+                            <p>Se a ti me confiou a piedade divina,</p>
+                            <p>Sempre me rege, me guarda, me governa, me ilumina.</p>
+                            <p>Amém.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="page-footer">
+                    <button class="prev-btn" onclick="prevPage()">
+                        <i class="fas fa-arrow-left"></i>
+                    </button>
+                    <button class="next-btn" onclick="nextPage()">
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Página 6 - Credo -->
+        <div class="page" id="page-4">
+            <div class="page-content">
+                <div class="page-header">
+                    <div class="chapter-caption">
+                        <i class="fas fa-cross small-cross"></i>
+                        <span>Capítulo 4</span>
+                    </div>
+                </div>
+                <div class="page-body">
+                    <h2 class="page-title">Credo</h2>
+                    <div class="prayer-content">
+                        <div class="prayer-text">
+                            <p>Creio em Deus Pai todo-poderoso,</p>
+                            <p>Criador do céu e da terra.</p>
+                            <p>E em Jesus Cristo, seu único Filho, nosso Senhor,</p>
+                            <p>Que foi concebido pelo poder do Espírito Santo,</p>
+                            <p>Nasceu da Virgem Maria,</p>
+                            <p>Padeceu sob Pôncio Pilatos,</p>
+                            <p>Foi crucificado, morto e sepultado,</p>
+                            <p>Desceu à mansão dos mortos,</p>
+                            <p>Ressuscitou ao terceiro dia,</p>
+                            <p>Subiu aos céus,</p>
+                            <p>Está sentado à direita de Deus Pai todo-poderoso,</p>
+                            <p>Donde há de vir a julgar os vivos e os mortos.</p>
+                            <p>Creio no Espírito Santo,</p>
+                            <p>Na Santa Igreja Católica,</p>
+                            <p>Na comunhão dos santos,</p>
+                            <p>Na remissão dos pecados,</p>
+                            <p>Na ressurreição da carne,</p>
+                            <p>Na vida eterna.</p>
+                            <p>Amém.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="page-footer">
+                    <button class="prev-btn" onclick="prevPage()">
+                        <i class="fas fa-arrow-left"></i>
+                    </button>
+                    <button class="next-btn" onclick="nextPage()">
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Página 7 - Credo Niceno-Constantinopolitano -->
+        <div class="page" id="page-5">
+            <div class="page-content">
+                <div class="page-header">
+                    <div class="chapter-caption">
+                        <i class="fas fa-cross small-cross"></i>
+                        <span>Capítulo 5</span>
+                    </div>
+                </div>
+                <div class="page-body">
+                    <h2 class="page-title">Credo Niceno-Constantinopolitano</h2>
+                    <div class="prayer-content">
+                        <div class="prayer-text">
+                            <p>Creio em um só Deus, Pai todo-poderoso,</p>
+                            <p>Criador do céu e da terra,</p>
+                            <p>De todas as coisas visíveis e invisíveis.</p>
+                            <p>Creio em um só Senhor, Jesus Cristo,</p>
+                            <p>Filho Unigênito de Deus,</p>
+                            <p>Nascido do Pai antes de todos os séculos:</p>
+                            <p>Deus de Deus, Luz da Luz,</p>
+                            <p>Deus verdadeiro de Deus verdadeiro,</p>
+                            <p>Gerado, não criado, consubstancial ao Pai.</p>
+                            <p>Por ele todas as coisas foram feitas.</p>
+                            <p>E por nós, homens, e para nossa salvação,</p>
+                            <p>Desceu dos céus:</p>
+                            <p>E se encarnou pelo Espírito Santo,</p>
+                            <p>No seio da Virgem Maria,</p>
+                            <p>E se fez homem.</p>
+                            <p>Também por nós foi crucificado sob Pôncio Pilatos;</p>
+                            <p>Padeceu e foi sepultado.</p>
+                            <p>Ressuscitou ao terceiro dia,</p>
+                            <p>Conforme as Escrituras;</p>
+                            <p>E subiu aos céus,</p>
+                            <p>Onde está sentado à direita do Pai.</p>
+                            <p>De novo há de vir em sua glória,</p>
+                            <p>Para julgar os vivos e os mortos;</p>
+                            <p>E o seu reino não terá fim.</p>
+                            <p>Creio no Espírito Santo,</p>
+                            <p>Senhor que dá a vida,</p>
+                            <p>E procede do Pai e do Filho;</p>
+                            <p>E com o Pai e o Filho é adorado e glorificado:</p>
+                            <p>Ele que falou pelos profetas.</p>
+                            <p>Creio na Igreja, una, santa, católica e apostólica.</p>
+                            <p>Professo um só batismo para a remissão dos pecados.</p>
+                            <p>E espero a ressurreição dos mortos</p>
+                            <p>E a vida do mundo que há de vir.</p>
+                            <p>Amém.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="page-footer">
+                    <button class="prev-btn" onclick="prevPage()">
+                        <i class="fas fa-arrow-left"></i>
+                    </button>
+                    <button class="next-btn" onclick="nextPage()">
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Página 8 - Glória ao Pai -->
+        <div class="page" id="page-6">
+            <div class="page-content">
+                <div class="page-header">
+                    <div class="chapter-caption">
+                        <i class="fas fa-cross small-cross"></i>
+                        <span>Capítulo 6</span>
+                    </div>
+                </div>
+                <div class="page-body">
+                    <h2 class="page-title">Glória ao Pai</h2>
+                    <div class="prayer-content">
+                        <div class="prayer-text">
+                            <p>Glória ao Pai, ao Filho e ao Espírito Santo.</p>
+                            <p>Como era no princípio, agora e sempre,</p>
+                            <p>Por todos os séculos dos séculos.</p>
+                            <p>Amém.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="page-footer">
+                    <button class="prev-btn" onclick="prevPage()">
+                        <i class="fas fa-arrow-left"></i>
+                    </button>
+                    <button class="next-btn" onclick="nextPage()">
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Página 9 - Salve Rainha -->
+        <div class="page" id="page-7">
+            <div class="page-content">
+                <div class="page-header">
+                    <div class="chapter-caption">
+                        <i class="fas fa-cross small-cross"></i>
+                        <span>Capítulo 7</span>
+                    </div>
+                </div>
+                <div class="page-body">
+                    <h2 class="page-title">Salve Rainha</h2>
+                    <div class="prayer-content">
+                        <div class="prayer-text">
+                            <p>Salve Rainha, Mãe de misericórdia,</p>
+                            <p>Vida, doçura e esperança nossa, salve!</p>
+                            <p>A vós bradamos, os degredados filhos de Eva.</p>
+                            <p>A vós suspiramos, gemendo e chorando</p>
+                            <p>Neste vale de lágrimas.</p>
+                            <p>Eia, pois, advogada nossa,</p>
+                            <p>Esses vossos olhos misericordiosos a nós volvei,</p>
+                            <p>E depois deste desterro nos mostrai Jesus,</p>
+                            <p>Bendito fruto do vosso ventre.</p>
+                            <p>Ó clemente, ó piedosa,</p>
+                            <p>Ó doce sempre Virgem Maria.</p>
+                            <p>Rogai por nós, Santa Mãe de Deus,</p>
+                            <p>Para que sejamos dignos das promessas de Cristo.</p>
+                            <p>Amém.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="page-footer">
+                    <button class="prev-btn" onclick="prevPage()">
+                        <i class="fas fa-arrow-left"></i>
+                    </button>
+                    <button class="next-btn" onclick="nextPage()">
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Página 10 - Ato de Contrição (COM IMAGEM) -->
+        <div class="page" id="page-8">
+            <div class="page-content">
+                <div class="page-header">
+                    <div class="chapter-caption">
+                        <i class="fas fa-cross small-cross"></i>
+                        <span>Capítulo 8</span>
+                    </div>
+                </div>
+                <div class="page-body">
+                    <h2 class="page-title">Ato de Contrição</h2>
+                    <div class="prayer-content">
+                        <div class="prayer-text">
+                            <p>Meu Deus, eu me arrependo, de todo o coração,</p>
+                            <p>De todos os meus pecados,</p>
+                            <p>Porque pecando, não apenas mereço as vossas penas,</p>
+                            <p>Mas sobretudo porque ofendi a Vós,</p>
+                            <p>Meu Deus, que sois todo bom e digno de ser amado.</p>
+                            <p>Por isso, proponho firmemente,</p>
+                            <p>Com a ajuda de vossa graça,</p>
+                            <p>Não pecar mais e fugir das ocasiões de pecado.</p>
+                            <p>Amém.</p>
+                        </div>
+                        <div class="illustration">
+                            <!-- Imagem de pessoa ajoelhada em oração (fundo branco) -->
+                            <div class="image-container">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPIBxI46oe94WScw4lSQ5q0OxhafsZk_eK8Q&s" 
+                                     alt="Pessoa ajoelhada em oração" 
+                                     class="custom-image">
+                                <p class="illustration-caption">Humildade e arrependimento</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="page-footer">
+                    <button class="prev-btn" onclick="prevPage()">
+                        <i class="fas fa-arrow-left"></i>
+                    </button>
+                    <button class="next-btn" onclick="nextPage()">
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Página 11 - Os 10 Mandamentos -->
+        <div class="page" id="page-9">
+            <div class="page-content">
+                <div class="page-header">
+                    <div class="chapter-caption">
+                        <i class="fas fa-cross small-cross"></i>
+                        <span>Capítulo 9</span>
+                    </div>
+                </div>
+                <div class="page-body">
+                    <h2 class="page-title">Os 10 Mandamentos (Lei de Deus)</h2>
+                    <div class="commandments-list">
+                        <ol>
+                            <li>Amar a Deus sobre todas as coisas.</li>
+                            <li>Não tomar seu santo nome em vão.</li>
+                            <li>Guardar domingos e festas de guarda.</li>
+                            <li>Honrar pai e mãe.</li>
+                            <li>Não matar.</li>
+                            <li>Não pecar contra a castidade.</li>
+                            <li>Não furtar.</li>
+                            <li>Não levantar falso testemunho.</li>
+                            <li>Não desejar a mulher do próximo.</li>
+                            <li>Não cobiçar as coisas alheias.</li>
+                        </ol>
+                    </div>
+                </div>
+                <div class="page-footer">
+                    <button class="prev-btn" onclick="prevPage()">
+                        <i class="fas fa-arrow-left"></i>
+                    </button>
+                    <button class="next-btn" onclick="nextPage()">
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Página 12 - Os 5 Mandamentos da Igreja (COM IMAGEM) -->
+        <div class="page" id="page-10">
+            <div class="page-content">
+                <div class="page-header">
+                    <div class="chapter-caption">
+                        <i class="fas fa-cross small-cross"></i>
+                        <span>Capítulo 10</span>
+                    </div>
+                </div>
+                <div class="page-body">
+                    <h2 class="page-title">Os 5 Mandamentos da Igreja</h2>
+                    <div class="commandments-list">
+                        <ol>
+                            <li>Participar da missa aos domingos e festas de guarda.</li>
+                            <li>Confessar-se ao menos uma vez por ano.</li>
+                            <li>Comungar ao menos pela Páscoa da Ressurreição.</li>
+                            <li>Jejuar e abster-se de carne conforme manda a Santa Madre Igreja.</li>
+                            <li>Ajudar a Igreja em suas necessidades.</li>
+                        </ol>
+                    </div>
+                    <div class="illustration">
+                        <!-- Imagem de uma igreja (fundo branco) -->
+                        <div class="image-container">
+                            <img src="https://static.vecteezy.com/ti/vetor-gratis/p1/46856549-igreja-icone-imagem-projeto-logotipo-em-branco-fundo-igreja-casa-icone-gratis-vetor.jpg" 
+                                 alt="Igreja com arquitetura tradicional" 
+                                 class="custom-image">
+                            <p class="illustration-caption">A Casa de Deus</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="page-footer">
+                    <button class="prev-btn" onclick="prevPage()">
+                        <i class="fas fa-arrow-left"></i>
+                    </button>
+                    <button class="next-btn" onclick="nextPage()">
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Página 13 - Página Especial -->
+        <div class="page" id="page-11">
+            <div class="page-content">
+                <div class="page-header">
+                    <div class="chapter-caption">
+                        <i class="fas fa-cross small-cross"></i>
+                        <span>Capítulo Especial</span>
+                    </div>
+                </div>
+                <div class="page-body">
+                    <div class="special-topic">
+                        <h2 class="page-title">Eucaristia</h2>
+                        <div class="text-content">
+                            <p>A Eucaristia é o sacramento no qual os cristãos recebem o corpo e o sangue de Jesus Cristo sob as aparências de pão e vinho. É o memorial da paixão, morte e ressurreição de Cristo, e a fonte e ápice de toda a vida cristã.</p>
+                            <p>Na Eucaristia, Cristo está presente de modo único e singular: realmente, verdadeiramente e substancialmente, com seu corpo, seu sangue, sua alma e sua divindade.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="special-topic">
+                        <h2 class="page-title">Jejuar e abster-se</h2>
+                        <div class="text-content">
+                            <p>O jejum e a abstinência são práticas de penitência que ajudam os fiéis a dominar seus instintos, a fazer oração com mais liberdade e a se solidarizar com os necessitados.</p>
+                            <p>A Igreja prescreve o jejum na Quarta-feira de Cinzas e na Sexta-feira Santa, e a abstinência de carne às sextas-feiras da Quaresma. Estas práticas nos lembram da paixão de Cristo e nos preparam para as festas litúrgicas.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="page-footer">
+                    <button class="prev-btn" onclick="prevPage()">
+                        <i class="fas fa-arrow-left"></i>
+                    </button>
+                    <button class="next-btn" onclick="nextPage()">
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Página 14 - Orações Autorais -->
+        <div class="page" id="page-12">
+            <div class="page-content">
+                <div class="page-header">
+                    <div class="chapter-caption">
+                        <i class="fas fa-cross small-cross"></i>
+                        <span>Orações Pessoais</span>
+                    </div>
+                </div>
+                <div class="page-body">
+                    <div class="personal-prayers">
+                        <div class="prayer-item">
+                            <h3 class="prayer-title">Oração pela Fé</h3>
+                            <div class="prayer-text">
+                                <p>Senhor, aumenta a minha fé!</p>
+                                <p>Que eu possa ver além das aparências e confiar plenamente em Vós.</p>
+                                <p>Que nos momentos de dúvida e incerteza,</p>
+                                <p>Eu lembre do vosso amor infinito e da vossa presença constante.</p>
+                                <p>Ajudai-me a caminhar na fé, mesmo quando não compreendo os vossos desígnios.</p>
+                                <p>Que a minha confiança em Vós seja firme como a rocha.</p>
+                                <p>Amém.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="prayer-item">
+                            <h3 class="prayer-title">Oração pela Esperança</h3>
+                            <div class="prayer-text">
+                                <p>Ó Deus de toda esperança,</p>
+                                <p>Renovai em meu coração a confiança nas vossas promessas.</p>
+                                <p>Que mesmo nas horas mais difíceis,</p>
+                                <p>Eu mantenha viva a chama da esperança.</p>
+                                <p>Que a certeza da vossa ressurreição</p>
+                                <p>Ilumine os meus dias e dê sentido às minhas lutas.</p>
+                                <p>Que eu seja, para os que me cercam,</p>
+                                <p>Um sinal da esperança que não decepciona.</p>
+                                <p>Amém.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="signature">
+                            <p>- Cardoso Milton</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="page-footer">
+                    <button class="prev-btn" onclick="prevPage()">
+                        <i class="fas fa-arrow-left"></i>
+                    </button>
+                    <div class="page-indicator">Fim</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Efeito de virada de página -->
+    <div class="page-turn-effect"></div>
+
+    <!-- Índice de navegação (apenas para desktop) -->
+    <div class="navigation-index">
+        <button class="index-toggle" onclick="toggleIndex()">
+            <i class="fas fa-book"></i>
+        </button>
+        <div class="index-content">
+            <h3>Índice</h3>
+            <ul>
+                <li><a href="#" onclick="goToPage(0)">Capa</a></li>
+                <li><a href="#" onclick="goToPage(1)">Introdução</a></li>
+                <li><a href="#" onclick="goToPage(2)">Pai Nosso</a></li>
+                <li><a href="#" onclick="goToPage(3)">Ave Maria</a></li>
+                <li><a href="#" onclick="goToPage(4)">Santo Anjo</a></li>
+                <li><a href="#" onclick="goToPage(5)">Credo</a></li>
+                <li><a href="#" onclick="goToPage(6)">Credo Niceno</a></li>
+                <li><a href="#" onclick="goToPage(7)">Glória ao Pai</a></li>
+                <li><a href="#" onclick="goToPage(8)">Salve Rainha</a></li>
+                <li><a href="#" onclick="goToPage(9)">Ato de Contrição</a></li>
+                <li><a href="#" onclick="goToPage(10)">10 Mandamentos</a></li>
+                <li><a href="#" onclick="goToPage(11)">5 Mandamentos da Igreja</a></li>
+                <li><a href="#" onclick="goToPage(12)">Eucaristia e Jejum</a></li>
+                <li><a href="#" onclick="goToPage(13)">Orações Autorais</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
